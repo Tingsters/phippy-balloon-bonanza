@@ -4,17 +4,29 @@ A small Godot arcade-game example created during the Phippy AI Game Workshop.
 Move Phippy across the island, catch as many balloon pods as possible, and
 beat the 45-second clock.
 
+## Requirements
+
+- [Godot 4.7](https://godotengine.org/download/) (the compatibility renderer is supported)
+- No additional plugins or dependencies
+
 ## Run the game
 
-1. Install [Godot 4.7](https://godotengine.org/download/).
-2. Import `project.godot` in the Godot project manager.
+### Godot project manager
+
+1. Open the Godot project manager and select **Import**.
+2. Choose this repository's `project.godot` file, then select **Import & Edit**.
 3. Press **F6** or click **Run Project**.
 
-From a terminal with Godot on your path, you can also run:
+### Command line
+
+With Godot available on your `PATH`, run this command from the repository root:
 
 ```bash
 godot --path .
 ```
+
+Some installations name the executable `godot4`; if `godot` is not found, use
+`godot4 --path .` instead.
 
 ## Controls
 
